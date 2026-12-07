@@ -5,7 +5,7 @@
 
 ## 1. Objective
 
-- **Problem:** Municipal infrastructure information is fragmented across public and private organizations, separate departments and goals, software platforms and databases. Road maintenance and underground infrastructure projects are often assessed, planned and scheduled independently, creating inefficiencies in construction, maintenance and municipal and private spending.
+- **Problem:** Municipal infrastructure information is fragmented across public and private organizations, separate departments and goals, software platforms and databases. Road maintenance and underground infrastructure projects are often assessed, planned and scheduled independently, creating inefficiencies in maintenance and construction planning, inherently hiking municipal and private spending.
 - **Desired outcome:** A decision-support system that enables municipalities to better anticipate maintenance needs and coordinate construction prioritizion enablement based on cost, risk, urgency and public impact.
 
 ## 2. Areas of Exploration
