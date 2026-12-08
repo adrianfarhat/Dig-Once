@@ -26,6 +26,6 @@ All Personal research, inferences, and work will be in the /features folder.
 
 ### Discovery
 
-→ [01-discovery/](01-discovery/README.md)
+→ [01-discovery/](Breakdown/phases/01-discovery/README.md)
 
 
