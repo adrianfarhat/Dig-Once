@@ -1,7 +1,7 @@
 <!-- feature_id: FD-0007 -->
-# Departments and silos
+# Stakeholders and responsibilities
 
-Who owns which part of the infrastructure picture, and where the handoffs break down.
+Who is involved and who is responsible for what: city departments, private organizations, the public.
 
 | Department | Owns | Notes |
 |---|---|---|
@@ -11,6 +11,10 @@ Who owns which part of the infrastructure picture, and where the handoffs break 
 | Operations / IT | CMMS and IoT | |
 | Finance | Costs and budgets | |
 | Capital planning | Future construction | |
+
+## Private organizations
+
+Utilities, telecom, gas and electric companies and contractors: what they do, what data they hold and what they need protected.
 
 ## Where coordination fails today
 

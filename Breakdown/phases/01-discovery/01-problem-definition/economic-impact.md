@@ -1,5 +1,5 @@
 <!-- feature_id: FD-0052 -->
-# Cost of not coordinating
+# Economic impact
 
 Repeated excavation, wasted money and traffic disruption.
 

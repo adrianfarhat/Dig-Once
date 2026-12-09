@@ -1,5 +1,5 @@
 <!-- feature_id: FD-0046 -->
-# Sensitive data
+# Data access and security
 
 What must be protected: critical-infrastructure locations, proprietary data and methods.
 
