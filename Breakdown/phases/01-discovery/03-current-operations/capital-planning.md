@@ -1,5 +1,5 @@
 <!-- feature_id: FD-0050 -->
-# Planning cycles
+# Capital planning
 
 Capital plans, budget years, asset lifespans and no-dig periods after paving.
 
