@@ -32,15 +32,14 @@ The software should differ across organizations based on the domains being used.
 Separating independent planning from cross-organizational coordination. For cross-org coordination, exchange contracts ensures information is kept in the desired system under agreed ownership rules. The independent level is owned by the specific org, the coordination layer can be centrally operated on a third party system or jointly operated under each orgs ownership. This is a conceptual, high-level and does not fully take into account existing technologies capabilities. 
 
 <!-- notes:start above -->
-**[Conceptual\_Architecture](https://github.com/adrianfarhat/Dig-Once/raw/0ff983efcc9fa2061bff75c3193c75e170f5f217/Breakdown/phases/02-planning/diagrams/high-end-scope_conceptual-architecture.svg)** · !#`FD-0062-D1`
+**[Conceptual\_Architecture](https://github.com/adrianfarhat/Dig-Once/raw/9c58315e9cd9ebf4d392ec964cf2b0340fb3c874/Breakdown/phases/02-planning/diagrams/high-end-scope_conceptual-architecture.svg)** · !#`FD-0062-D1`
 <!-- notes:end -->
 
 <!-- diagram:start FD-0062-D1 sha256:95d67a2a8053a3a0 nocaption -->
 ```mermaid
 flowchart TB
   accTitle: Conceptual_Architecture
-  D@{ img: "https://github.com/adrianfarhat/Dig-Once/raw/0ff983efcc9fa2061bff75c3193c75e170f5f217/Breakdown/phases/02-planning/diagrams/high-end-scope_conceptual-architecture.svg", label: "", pos: "b", w: 827, h: 1232, constraint: "on" }
-  style D fill:none,stroke:none
+  D@{ img: "https://github.com/adrianfarhat/Dig-Once/raw/9c58315e9cd9ebf4d392ec964cf2b0340fb3c874/Breakdown/phases/02-planning/diagrams/high-end-scope_conceptual-architecture.svg", label: "", pos: "b", w: 545, h: 800, constraint: "on" }
 ```
 <!-- diagram:end -->
 
@@ -84,9 +83,9 @@ Utility Networks can show downstream inner-system dependencies and can and shoul
 Simple ontologies that can grow on a per-case basis and be connected with open relationships can establish the meanings and relationships applicable for coordination. These relationships can be used as the system grows and defined solely per implementation. The Muddi model below begins a framework foundation for underground information. Standards can be reused but must be evaluated per organization and organizational assets before building connections for cross-org evaluation if necessary. Once relationships are set, and data is ensured in quality, scenarios are easier to rebuild in future scenario evaluation.
 
 
-<img src="https://github.com/adrianfarhat/Dig-Once/raw/0ff983efcc9fa2061bff75c3193c75e170f5f217/Breakdown/phases/02-planning/images/high-end-scope-20261228-124736.png" alt="" width="803">
+<img src="https://github.com/adrianfarhat/Dig-Once/raw/9c58315e9cd9ebf4d392ec964cf2b0340fb3c874/Breakdown/phases/02-planning/images/high-end-scope-20261228-124736.png" alt="" width="803">
 
-<img src="https://github.com/adrianfarhat/Dig-Once/raw/0ff983efcc9fa2061bff75c3193c75e170f5f217/Breakdown/phases/02-planning/images/high-end-scope-20261228-124828.png" alt="" width="803">
+<img src="https://github.com/adrianfarhat/Dig-Once/raw/9c58315e9cd9ebf4d392ec964cf2b0340fb3c874/Breakdown/phases/02-planning/images/high-end-scope-20261228-124828.png" alt="" width="803">
 
 </details>
 
