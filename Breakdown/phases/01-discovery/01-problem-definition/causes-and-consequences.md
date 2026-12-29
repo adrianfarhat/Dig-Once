@@ -114,7 +114,7 @@ National Academies of Sciences, Engineering, and Medicine. 2026. Depicting Utili
 - Project-Specific & user adjustments
 - Standardized documentation protocols
 
-<img src="https://github.com/adrianfarhat/Dig-Once/raw/0ff983efcc9fa2061bff75c3193c75e170f5f217/Breakdown/phases/01-discovery/01-problem-definition/images/causes-and-consequences-20261213-051109.png" alt="" width="286">
+<img src="https://github.com/adrianfarhat/Dig-Once/raw/9c58315e9cd9ebf4d392ec964cf2b0340fb3c874/Breakdown/phases/01-discovery/01-problem-definition/images/causes-and-consequences-20261213-051109.png" alt="" width="286">
 
 NCHRP Research Report 1180, Chapter 4 — Depiction of Utility Data, 2026 (https://www.nationalacademies.org/read/29432/chapter/6)
 
