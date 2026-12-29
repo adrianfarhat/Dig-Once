@@ -36,7 +36,12 @@ Separating independent planning from cross-organizational coordination. For cros
 <!-- notes:end -->
 
 <!-- diagram:start FD-0062-D1 sha256:95d67a2a8053a3a0 nocaption -->
-![Conceptual\_Architecture](https://github.com/adrianfarhat/Dig-Once/raw/0ff983efcc9fa2061bff75c3193c75e170f5f217/Breakdown/phases/02-planning/diagrams/high-end-scope_conceptual-architecture.svg)
+```mermaid
+flowchart TB
+  accTitle: Conceptual_Architecture
+  D@{ img: "https://github.com/adrianfarhat/Dig-Once/raw/0ff983efcc9fa2061bff75c3193c75e170f5f217/Breakdown/phases/02-planning/diagrams/high-end-scope_conceptual-architecture.svg", label: "", pos: "b", w: 827, h: 1232, constraint: "on" }
+  style D fill:none,stroke:none
+```
 <!-- diagram:end -->
 
 </details>
